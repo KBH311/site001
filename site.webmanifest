@@ -1,0 +1,21 @@
+{
+  "name": "PlantParts Industrial",
+  "short_name": "PlantParts",
+  "description": "Practical MRO articles on O-rings, oil seals and hardware: measuring, sizing, ordering, stock and replacement.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a2f4f",
+  "theme_color": "#0a2f4f",
+  "icons": [
+    {
+      "src": "/assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
